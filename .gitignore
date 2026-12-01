@@ -1,2 +1,5 @@
 venv/
 scripts/data/
+database/__pycache__/
+data/
+rag/__pycache__
