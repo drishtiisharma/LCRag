@@ -1,0 +1,7 @@
+pydantic
+pydantic-settings
+pyyaml
+python-dotenv
+pytest
+ruff
+loguru
